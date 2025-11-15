@@ -19,8 +19,8 @@ disableXML = true
 
 [menu]
 [[menu.main]]
-name = "Tutorials"
-url = "tutorials"
+name = "Posts"
+url = "posts"
 weight = 5
 
 [[menu.main]]
@@ -58,28 +58,28 @@ ShowCodeCopyButtons = true
 ShowToc = true
 
 
-  [params.profileMode]
-  enabled = true
-  title = "BIMGEEK"
-  subtitle = "Platform where various contents related to BIM, Design and Technology are shared"
-  imageUrl = "images/memoji-bimgeek.png"
-  imageTitle = "memoji-bimgeek"
-  
-  [[params.socialIcons]]
-  name = "github"
-  url = "https://github.com/bimgeek"
+[params.profileMode]
+enabled = true
+title = "BIMGEEK"
+subtitle = "Hey, I'm Mucahit Bilal Goker and this is my personal blog. Welcome!"
+imageUrl = "images/memoji-bimgeek.png"
+imageTitle = "memoji-bimgeek"
 
-  [[params.socialIcons]]
-  name = "YouTube"
-  url = "https://www.youtube.com/c/bimgeek"
+[[params.socialIcons]]
+name = "github"
+url = "https://github.com/bimgeek"
 
-  [[params.socialIcons]]
-  name = "LinkedIn"
-  url = "https://tr.linkedin.com/in/mücahit-bilal-göker-a44451121"
+[[params.socialIcons]]
+name = "YouTube"
+url = "https://www.youtube.com/c/bimgeek"
 
-  [[params.socialIcons]]
-  name = "email"
-  url = "mailto:mucahitbgoker@gmail.com"
+[[params.socialIcons]]
+name = "LinkedIn"
+url = "https://tr.linkedin.com/in/mücahit-bilal-göker-a44451121"
+
+[[params.socialIcons]]
+name = "email"
+url = "mailto:mucahitbgoker@gmail.com"
 
 [taxonomies]
 category = "categories"
@@ -113,4 +113,4 @@ disableInlineCSS = true
 disableInlineCSS = true
 
 [outputs]
-home = [ "HTML", "RSS", "JSON" ]
+home = ["HTML", "RSS", "JSON"]
