@@ -19,8 +19,8 @@ disableXML = true
 
 [menu]
 [[menu.main]]
-name = "Tutorials"
-url = "tutorials"
+name = "Posts"
+url = "posts"
 weight = 5
 
 [[menu.main]]
