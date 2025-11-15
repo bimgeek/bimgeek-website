@@ -27,11 +27,11 @@ cover:
 ---
 <img src="/images/about/profile.png" width=350px  >
 
-## Hey👋🏻, I'm Mucahit Bilal, a Computational Design Technologist living in Turkey.
+## Hey👋🏻, I'm Mucahit Bilal.
 
-With background in architecture, I am passionate about computational design and BIM. Currently, I am working at **[Kalyon Co.](https://kalyonholding.com/Home)** as a Computational Design Specialist, working across multiple projects doing a lot of automation for tedious tasks. I am specialised in the use of BIM and its implementation in a wide variety of project scales and types. I have a high level of understanding in **Python🐍, Dynamo and Grasshopper🦗**. 
+I come from the AEC industry, where I built a strong understanding of how architects, engineers, and construction professionals work. Currently, I'm a Product Owner at [🟦 Speckle](https://speckle.systems), focused on solving problems—whether that's streamlining workflows, building better integrations, or helping teams collaborate more effectively with their data and tools.
 
-I envision a connected, progressive and collaborative AEC Industry. I have a strong level of ability to organize activities, work with team members and increase the motivation of team. I am open to learn, extend, and improve the individual capabilities and communication skills. I love learning new things, tools and softwares in my spare time.
+I love learning new things. New tools, techniques, approaches. I'm always exploring. And I love teaching just as much, which is why I create video tutorials and share what I learn along the way. If I can help someone work smarter or discover something useful, that makes it all worthwhile.
 
 If you want to learn more about me👇🏻:
 
