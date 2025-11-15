@@ -31,19 +31,32 @@ cover:
 ## Summary
 ---
 
-I am an architect with experience in a wide variety of project scales and types, worked with designers, engineers and contractors in all phases of building design and construction. I leverage BIM, VDC and Design Technology to provide impactful tools for project success. My current focus is on design automation and leveraging data in BIM models for meaningful results.
+I work as a Product Owner, defining product vision, managing stakeholder needs, and ensuring product works smoothly through QA/QC. I love teaching and sharing what I learn. Creating educational content and video tutorials is something I genuinely enjoy. 
 
-<a href="/cv/MücahitBilalGöker-CV.pdf">
-    {{< custom-button ionicon="attach" text="Download PDF">}}
-</a>
+My background is in the AEC industry, which gives me a solid understanding of how architects, engineers, and construction teams actually work. This helps me solve real problems and build tools that help teams collaborate better with their data.
 
 ## Professional Experience
 
 ---
 
+### [@Speckle](https://speckle.systems)
+*June 2022 - Present*
+
+#### Product Owner
+- Manage stakeholder relationships and gather requirements from industry users
+- Oversee QA/QC processes to ensure quality and reliability of integrations
+- Create educational content, video tutorials, and documentation for the community
+- Collaborate with engineering team to prioritize features and improvements
+
+#### Solutions Architect
+- Drive customer adoption through product demonstrations and presentations to potential clients
+- Provide technical support and resolve integration challenges for community members
+- Develop educational resources including video tutorials and technical documentation
+- Coordinate and facilitate community events and workshops
+
 ### Computational Design Specialist [@Kalyon Co.](https://kalyonholding.com/Home)
 
-*Jan 2020 - Present*
+*Jan 2020 - June 2022*
 
 - BIM Support tasks: BIM Coordination and daily management of BIM projects from modeling to clash detection and simulation
 - Project set-up based on project BIM requirements and provide advice on best practice.
@@ -58,7 +71,7 @@ I am an architect with experience in a wide variety of project scales and types,
 
 ### Guest Instructor [@ITU](https://www.itu.edu.tr)
 
-*Sep 2021 - Present*
+*Sep 2021 - Sep 2022*
 
 - ITU MTZ Master's Programme - Special Topics in Construction 1/2 Courses
 
@@ -84,41 +97,21 @@ I am an architect with experience in a wide variety of project scales and types,
 
 ### Freelance Instructor 
 
-*July 2017 - Present*
+*July 2017 - June 2022*
 
 - Providing courses to individuals on Autodesk Revit, Dynamo, Rhinoceros and Grasshopper
-
-## Education
-
----
-
-### MSGSU
-
-Masters in Architectural and Urban Informatics Applications
-
-*GPA: 3.95 (currently)*
-
-### Istanbul Technical University
-
-Bachelors in Architecture
-
-*GPA: 3.08*
 
 ## Technical Skills
 
 ---
 
-### Advanced
+### Product Knowledge
 
-Autodesk Revit, Dynamo, Grasshopper, Rhinoceros, AutoCAD, Sketchup, Photoshop
+AutoCAD, Revit, Dynamo, Navisworks, Power BI, Rhino, Grasshopper, SketchUp, Blender, Autodesk Construction Cloud
 
-### Good
+### Programming Knowledge
 
-Python, RevitAPI, Navisworks, PowerBI, BIM360, Enscape, Twinmotion
-
-### Basic
-
-C#, HTML, CSS, Javascript, Hugo, Git
+Python, C#, Power Query
 
 ## Awards
 
@@ -136,30 +129,37 @@ April 2018
 
 Project includes the design of a social center to be used by students at ITU Ayazaga Campus. Main point of this competition was designing a building with other disciplines involved in a BIM process.
 
+## Education
+
+---
+
+### MSGSU
+
+Masters in Architectural and Urban Informatics Applications
+
+*2020-2023 (Completed coursework)*
+
+*GPA: 3.95*
+
+### Istanbul Technical University
+
+Bachelors in Architecture
+
+*GPA: 3.08*
+
 ## Community and Volunteer Experience
 
 ---
 
-Much of what I have learned is from the people around me. For this reason, if I want to improve myself in a field, I surround myself with people who are interested in the same subject. It's also really nice to be with people you speak the same language with.
-
 ### BIM4TURKEY
 *Board Member*
 
-*[BIM4TURKEY](https://bim4turkey.com/en)* is a platform belonging to “Building Information Modeling and Management Association”. It aims to facilitate the integration of Building Information Modelling and Management (BIM) easier and smoother to the building industry, higher education and public companies.
-
-We have founded it to create an atmosphere around the subject of BIM. Now, it has turned into an umbrella organization rather than a platform. All the major construction companies (such as TURNER, Kalyon (my current company), BSI and many more) have partnered with us in achieving our mission.
-
-### SPECKLE
-*Contributor*
-
-*[Speckle](https://speckle.systems)* is a cloud based solution for the AEC industry that provides interoperability, real time collaboration, data management, versioning and automation. I am a firm believer in this project and try to contribute by reporting bugs, suggesting new features and creating tutorials that showcases how to use Speckle in our workflows.
+Co-founded *[BIM4TURKEY](https://bim4turkey.com/en)*, the Building Information Modeling and Management Association platform. We facilitate BIM integration in the Turkish construction industry, higher education, and public sector, partnering with major companies including TURNER, Kalyon, and BSI.
 
 ### CO.DE:IST
 
-**`CO.DE:IST`** is a community of Computational Design enthusiasts in Istanbul. Our reason for establishing this community was to learn from each other and increase the knowledge in our country. We get together every two weeks and each week has its topic. That week’s speaker presents his work to the community. Presentation topics can be a solution brought by the speakers in their workflow processes via Dynamo, Grasshopper or Revit API. We have learned a lot from each other since this community was formed.
+Co-founded a Computational Design community in Istanbul. We meet monthly to share knowledge and solutions using programming and tools like Dynamo, Grasshopper, and Revit API.
 
 ### OSArch Community
 
-The **Open-Source Architecture Community** brings together like-minded users and developers who share a common goal: that the built environment can be designed, constructed, operated, and recycled with free/libre and open-source software, with increased transparency, and a more ethical approach.
-
-I have been involved with the OSArch community for about **a year** now. I have been creating **graphic designs** for meetups and operating the **[OSArch Youtube Channel.](https://www.youtube.com/c/OSArchOrg/videos)**
+Contributed to the **Open-Source Architecture Community** in the past by creating graphic designs for meetups and operating the **[OSArch Youtube Channel.](https://www.youtube.com/c/OSArchOrg/videos)**
