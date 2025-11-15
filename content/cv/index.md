@@ -28,7 +28,7 @@ cover:
 
 # **Mücahit Bilal GÖKER**
 
-## Summary ✍
+## Summary
 ---
 
 I am an architect with experience in a wide variety of project scales and types, worked with designers, engineers and contractors in all phases of building design and construction. I leverage BIM, VDC and Design Technology to provide impactful tools for project success. My current focus is on design automation and leveraging data in BIM models for meaningful results.
@@ -37,7 +37,7 @@ I am an architect with experience in a wide variety of project scales and types,
     {{< custom-button ionicon="attach" text="Download PDF">}}
 </a>
 
-## Professional Experience 🎩
+## Professional Experience
 
 ---
 
@@ -56,7 +56,7 @@ I am an architect with experience in a wide variety of project scales and types,
 - Provide technical support for BIM enabling software applications to the project teams
 - Organize workshops and trainings to internal staff members
 
-### Guest Instructor👨‍🏫 [@ITU](https://www.itu.edu.tr)
+### Guest Instructor [@ITU](https://www.itu.edu.tr)
 
 *Sep 2021 - Present*
 
@@ -88,7 +88,7 @@ I am an architect with experience in a wide variety of project scales and types,
 
 - Providing courses to individuals on Autodesk Revit, Dynamo, Rhinoceros and Grasshopper
 
-## Education 🏫
+## Education
 
 ---
 
@@ -104,23 +104,23 @@ Bachelors in Architecture
 
 *GPA: 3.08*
 
-## Technical Skills 🐱‍👤
+## Technical Skills
 
 ---
 
 ### Advanced
 
-Autodesk Revit, Dynamo, Grasshopper🦗, Rhinoceros🦏, AutoCAD, Sketchup, Photoshop
+Autodesk Revit, Dynamo, Grasshopper, Rhinoceros, AutoCAD, Sketchup, Photoshop
 
 ### Good
 
-Python🐍, RevitAPI, Navisworks, PowerBI, BIM360, Enscape, Twinmotion
+Python, RevitAPI, Navisworks, PowerBI, BIM360, Enscape, Twinmotion
 
 ### Basic
 
 C#, HTML, CSS, Javascript, Hugo, Git
 
-## Awards 🥇
+## Awards
 
 ---
 
@@ -128,7 +128,7 @@ C#, HTML, CSS, Javascript, Hugo, Git
 
 April 2019
 
-Arbor Tower project have been awarded with Honorable Mention at eVolo Skyscraper Competition 2019. You can see the project details on the link above.☝🏻
+Arbor Tower project have been awarded with Honorable Mention at eVolo Skyscraper Competition 2019. You can see the project details on the link above.
 
 ### 3rd Place @Design Together with BIM
 
@@ -136,11 +136,11 @@ April 2018
 
 Project includes the design of a social center to be used by students at ITU Ayazaga Campus. Main point of this competition was designing a building with other disciplines involved in a BIM process.
 
-## Community and Volunteer Experience 🤝
+## Community and Volunteer Experience
 
 ---
 
-Much of what I have learned is from the people around me 👨‍👨‍👦. For this reason, if I want to improve myself in a field, I surround myself with people who are interested🤔 in the same subject. It’s also really nice to be with people you speak the same language with.
+Much of what I have learned is from the people around me. For this reason, if I want to improve myself in a field, I surround myself with people who are interested in the same subject. It's also really nice to be with people you speak the same language with.
 
 ### BIM4TURKEY
 *Board Member*
@@ -162,4 +162,4 @@ We have founded it to create an atmosphere around the subject of BIM. Now, it ha
 
 The **Open-Source Architecture Community** brings together like-minded users and developers who share a common goal: that the built environment can be designed, constructed, operated, and recycled with free/libre and open-source software, with increased transparency, and a more ethical approach.
 
-I have been involved with the OSArch community for about **a year** now. I have been creating **graphic designs🖼** for meetups and operating the **[OSArch Youtube Channel🔴.](https://www.youtube.com/c/OSArchOrg/videos)**
+I have been involved with the OSArch community for about **a year** now. I have been creating **graphic designs** for meetups and operating the **[OSArch Youtube Channel.](https://www.youtube.com/c/OSArchOrg/videos)**
